@@ -65,18 +65,18 @@ A curated list of awesome apps that support the WebDAV protocol ([RFC 4918](http
 
 *Standalone servers and personal cloud solutions specifically built for WebDAV and its extensions*
 
-* [copyparty](https://github.com/9001/copyparty) ⭐ 47,503 | 🐛 272 | 🌐 Python | 📅 2026-11-29 - a portable file server with resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails. It has an [Android app](https://f-droid.org/packages/me.ocv.partyup/).  `MIT` `Python`
-* [Stalwart](https://github.com/stalwartlabs/stalwart) ⭐ 16,630 | 🐛 29 | 🌐 Rust | 📅 2026-11-30 - Open-source Mailserver and WebDAV, CalDAV and CardDAV server written in Rust.
-* [SFTPGo](https://github.com/drakkan/sftpgo) ⭐ 12,888 | 🐛 187 | 🌐 Go | 📅 2026-11-30 - SFTP server with optional FTP/S and WebDAV support.
-* [miniserve](https://github.com/svenstaro/miniserve) ⭐ 8,189 | 🐛 96 | 🌐 Rust | 📅 2026-11-26 - A file sharing server, supports read-only WebDAV
-* [hacdias-webdav](https://github.com/hacdias/webdav) ⭐ 6,019 | 🐛 15 | 🌐 Go | 📅 2026-11-25 - A simple yet configurable WebDAV server written in Go.
+* [copyparty](https://github.com/9001/copyparty) ⭐ 47,519 | 🐛 274 | 🌐 Python | 📅 2026-11-29 - a portable file server with resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails. It has an [Android app](https://f-droid.org/packages/me.ocv.partyup/).  `MIT` `Python`
+* [Stalwart](https://github.com/stalwartlabs/stalwart) ⭐ 16,684 | 🐛 29 | 🌐 Rust | 📅 2026-12-01 - Open-source Mailserver and WebDAV, CalDAV and CardDAV server written in Rust.
+* [SFTPGo](https://github.com/drakkan/sftpgo) ⭐ 12,890 | 🐛 188 | 🌐 Go | 📅 2026-11-30 - SFTP server with optional FTP/S and WebDAV support.
+* [miniserve](https://github.com/svenstaro/miniserve) ⭐ 8,195 | 🐛 95 | 🌐 Rust | 📅 2026-12-01 - A file sharing server, supports read-only WebDAV
+* [hacdias-webdav](https://github.com/hacdias/webdav) ⭐ 6,021 | 🐛 15 | 🌐 Go | 📅 2026-12-01 - A simple yet configurable WebDAV server written in Go.
 * [Davis](https://github.com/tchapi/davis) ⭐ 771 | 🐛 14 | 🌐 PHP | 📅 2026-11-19 - a simple interfacefor `sabre/dav` based on `Symfony` and `Bootstrap`, largely inspired by `Baïkal`.
 * [dave](https://github.com/micromata/dave/) ⚠️ Archived - a simple WebDAV server written in Go. `Apache-2.0` `Golang`
 * [KaraDAV](https://github.com/kd2org/karadav) ⭐ 335 | 🐛 2 | 🌐 PHP | 📅 2026-10-05 - Lightweight and fast WebDAV server, compatible with NextCloud, OpenCloud and ownCloud apps. `AGPL` `PHP`
 * [PicoDAV](https://github.com/kd2org/picodav/) ⭐ 146 | 🐛 2 | 🌐 PHP | 📅 2025-12-11 - A lightweight single-file WebDAV server that can be dropped in any shared webhosting, including a web UI `AGPL` `PHP`
-* [filex](https://github.com/BRF-Tech/filex/blob/main/docs/WEBDAV.md) ⭐ 120 | 🐛 1 | 🌐 Go | 📅 2026-11-29 - a self-hosted file manager that serves each connected storage (local disk, S3, SFTP, FTP, SMB) over WebDAV, with the same accounts and permissions as its web UI. `MIT` `Golang`
-* [Seafile](https://github.com/haiwen/seafdav) ⭐ 93 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - A webdav server written in Python
-* [asgi-webdav](https://github.com/rexzhang/asgi-webdav) ⭐ 90 | 🐛 10 | 🌐 Python | 📅 2026-11-13 - an asynchronous WebDAV server, Support multi-provider, multi-account and permission control. `MIT` `Python`
+* [filex](https://github.com/BRF-Tech/filex/blob/main/docs/WEBDAV.md) ⭐ 145 | 🐛 3 | 🌐 Go | 📅 2026-11-30 - a self-hosted file manager that serves each connected storage (local disk, S3, SFTP, FTP, SMB) over WebDAV, with the same accounts and permissions as its web UI. `MIT` `Golang`
+* [Seafile](https://github.com/haiwen/seafdav) ⭐ 93 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - A webdav server written in Python
+* [asgi-webdav](https://github.com/rexzhang/asgi-webdav) ⭐ 90 | 🐛 10 | 🌐 Python | 📅 2026-12-01 - an asynchronous WebDAV server, Support multi-provider, multi-account and permission control. `MIT` `Python`
 * [QuickDAV](https://sciactive.com/quickdav/) - Network file transfer app. [Sources](https://github.com/sciactive/quickdav) ⭐ 60 | 🐛 0 | 🌐 Svelte | 📅 2026-03-15. `Apache-2.0`
 * [tolsen/limestone](https://github.com/tolsen/limestone) ⭐ 9 | 🐛 0 | 🌐 C | 📅 2011-03-14 - Advanced WebDAV server backed by a Postgres database. Supports ACL, Search, BIND, Redirect, and partial DeltaV.
 * [tolsen/limeberry](https://github.com/tolsen/limeberry) ⭐ 4 | 🐛 0 | 🌐 C | 📅 2011-01-28 - WebDAV server (Rails 1.2)
@@ -90,9 +90,9 @@ A curated list of awesome apps that support the WebDAV protocol ([RFC 4918](http
 * [sabre/dav](https://sabre.io/) - Open source CardDAV, CalDAV and WebDAV server.
 * [weborf](https://ltworf.github.io/weborf/) - a minimal HTTP server to share your files. Has a GUI [qweborf](https://ltworf.github.io/weborf/qweborf.html).
 * "Written in Rust". They all are similar to weborf by functionality but more advanced and fancy
-  * [sigoden/dufs](https://github.com/sigoden/dufs) ⭐ 11,199 | 🐛 12 | 🌐 Rust | 📅 2026-11-14
-  * [thecoshman/http](https://github.com/thecoshman/http) ⭐ 495 | 🐛 6 | 🌐 Rust | 📅 2026-08-07
-  * [messense/dav-server-rs](https://github.com/messense/dav-server-rs) ⭐ 243 | 🐛 3 | 🌐 Rust | 📅 2026-11-26 library for WebDAV and there are a lot of [small webservers based on it](https://github.com/messense/dav-server-rs/network/dependents) ⭐ 243 | 🐛 3 | 🌐 Rust | 📅 2026-11-26.
+  * [sigoden/dufs](https://github.com/sigoden/dufs) ⭐ 11,205 | 🐛 12 | 🌐 Rust | 📅 2026-11-14
+  * [thecoshman/http](https://github.com/thecoshman/http) ⭐ 496 | 🐛 6 | 🌐 Rust | 📅 2026-08-07
+  * [messense/dav-server-rs](https://github.com/messense/dav-server-rs) ⭐ 243 | 🐛 4 | 🌐 Rust | 📅 2026-11-26 library for WebDAV and there are a lot of [small webservers based on it](https://github.com/messense/dav-server-rs/network/dependents) ⭐ 243 | 🐛 4 | 🌐 Rust | 📅 2026-11-26.
 
 ### Web servers
 
@@ -121,8 +121,8 @@ A curated list of awesome apps that support the WebDAV protocol ([RFC 4918](http
 Online apps that can connect directly to your WebDAV share. You'll need a CORS enabled.
 See an example [WebDAV with CORS using Lighttpd](https://gist.github.com/stokito/0a6274106d407ba6d9fb776e7773445d)
 
-* [Supper Productivity](https://app.super-productivity.com/) - A powerful TODO App. [Source code](https://github.com/johannesjo/super-productivity) ⭐ 24,221 | 🐛 1,285 | 🌐 TypeScript | 📅 2026-11-30.
-* [KeeWeb](https://app.keeweb.info/) - A password manager [Source code](https://github.com/keeweb/keeweb) ⭐ 13,044 | 🐛 441 | 🌐 HTML | 📅 2026-05-08
+* [Supper Productivity](https://app.super-productivity.com/) - A powerful TODO App. [Source code](https://github.com/johannesjo/super-productivity) ⭐ 24,264 | 🐛 1,313 | 🌐 TypeScript | 📅 2026-12-01.
+* [KeeWeb](https://app.keeweb.info/) - A password manager [Source code](https://github.com/keeweb/keeweb) ⭐ 13,047 | 🐛 441 | 🌐 HTML | 📅 2026-05-08
 * [Diffuse](https://diffuse.sh/) - an onine music player [Source code](https://github.com/icidasset/diffuse) ⭐ 874 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-24.
 * [Davros](https://github.com/mnutt/davros) ⭐ 302 | 🐛 56 | 🌐 JavaScript | 📅 2026-11-05 - a web file manager in NodeJS that uses WebDAV as a protocol. Used by [Sandstorm.io](https://sandtorm.io)
 * [OxIDE](https://github.com/bootrino/reactoxide) ⚠️ Archived - a simple code editor that you can add to your ReactJS projects. `MIT` `TypeScript`
@@ -189,7 +189,7 @@ See an example [WebDAV with CORS using Lighttpd](https://gist.github.com/stokito
 
 *Apps used for backup and/or synchronizing data between multiple destinations*
 
-* [Duplicati](https://github.com/duplicati/duplicati) ⭐ 15,232 | 🐛 348 | 🌐 C# | 📅 2026-11-30 - Supports WebDAV as a backup target (for Windows, Mac and Linux).
+* [Duplicati](https://github.com/duplicati/duplicati) ⭐ 15,234 | 🐛 330 | 🌐 C# | 📅 2026-12-01 - Supports WebDAV as a backup target (for Windows, Mac and Linux).
 * [ioBroker.backitup](https://github.com/simatec/ioBroker.backitup) ⭐ 73 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-29 - a module for ioBroker home automation.
 * [rclone](https://rclone.org/) - Supports WebDAV as a backup target and [can itself act as a WebDAV server](https://rclone.org/commands/rclone_serve_webdav/) (for Windows, Mac and Linux).
 * [BackupKit](https://backupkit.io/use-cases/self-hosted-backup-windows) - Scheduled, encrypted backups with WebDAV as a backup target; archives are standard AES zip files (for Windows). `Proprietary`
@@ -200,8 +200,8 @@ See an example [WebDAV with CORS using Lighttpd](https://gist.github.com/stokito
 
 *Apps and browser extensions that support WebDAV in some form, e.g. for backup and sync*
 
-* [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,727 | 🐛 96 | 🌐 Dart | 📅 2026-11-28 – Micro habits tracking app with [sync via WebDAV](https://github.com/FriesI23/mhabit/wiki/Feature%EA%9E%89-WebDAV-Sync) ⭐ 1,727 | 🐛 96 | 🌐 Dart | 📅 2026-11-28. `AL2` `Dart`  `Apache-2.0`
-* [Noteriv](https://www.noteriv.com/) - Markdown note-taking app for Linux, macOS and Windows with [two-way vault sync over WebDAV](https://thejacedev.github.io/Noteriv/sync/webdav-sync). [Source code](https://github.com/thejacedev/Noteriv) ⭐ 136 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-24
+* [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,732 | 🐛 97 | 🌐 Dart | 📅 2026-12-01 – Micro habits tracking app with [sync via WebDAV](https://github.com/FriesI23/mhabit/wiki/Feature%EA%9E%89-WebDAV-Sync) ⭐ 1,732 | 🐛 97 | 🌐 Dart | 📅 2026-12-01. `AL2` `Dart`  `Apache-2.0`
+* [Noteriv](https://www.noteriv.com/) - Markdown note-taking app for Linux, macOS and Windows with [two-way vault sync over WebDAV](https://thejacedev.github.io/Noteriv/sync/webdav-sync). [Source code](https://github.com/thejacedev/Noteriv) ⭐ 138 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-24
 * [Buttercup](https://buttercup.pw/) - A password manager. [Source code](https://github.com/buttercup)
 * [Cryptomator](https://cryptomator.org/) - a tool to encrypt files and backup.
 * [KODI](https://kodi.tv/) - An advanced media player for smart TV: Raspberry Pi, Android, tvOS.
@@ -225,10 +225,10 @@ See an example [WebDAV with CORS using Lighttpd](https://gist.github.com/stokito
 
 *General purpose apps to browse and manage files on a WebDAV server*
 
-* [Android DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup) ⭐ 7,651 | 🐛 193 | 🌐 Kotlin | 📅 2026-11-30
-* [NextCloud Android App](https://github.com/nextcloud/android) ⭐ 5,745 | 🐛 1,606 | 🌐 Kotlin | 📅 2026-11-30 `GPL-2.0`
-* [Round Sync](https://github.com/newhinton/Round-Sync) ⭐ 2,456 | 🐛 202 | 🌐 Java | 📅 2025-11-16 Rclone sync for Android (fork of RCX). `GPL-3.0`
-* [RCX](https://github.com/x0b/rcx) ⭐ 2,075 | 🐛 145 | 🌐 Java | 📅 2023-11-26 Rclone sync for Android (unmaintained, use Round Sync). `GPL-3.0`
+* [Android DataBackup](https://github.com/XayahSuSuSu/Android-DataBackup) ⭐ 7,653 | 🐛 193 | 🌐 Kotlin | 📅 2026-12-01
+* [NextCloud Android App](https://github.com/nextcloud/android) ⭐ 5,748 | 🐛 1,612 | 🌐 Kotlin | 📅 2026-12-01 `GPL-2.0`
+* [Round Sync](https://github.com/newhinton/Round-Sync) ⭐ 2,457 | 🐛 204 | 🌐 Java | 📅 2025-11-16 Rclone sync for Android (fork of RCX). `GPL-3.0`
+* [RCX](https://github.com/x0b/rcx) ⭐ 2,076 | 🐛 145 | 🌐 Java | 📅 2023-11-26 Rclone sync for Android (unmaintained, use Round Sync). `GPL-3.0`
 * [alexbakker/webdav-provider](https://github.com/alexbakker/webdav-provider) ⭐ 286 | 🐛 3 | 🌐 Kotlin | 📅 2026-07-25 - WebDAV storage to other apps through Android's Storage Access Framework (SAF). `GPL-3.0`
 * [EasySync](https://github.com/phpbg/easysync) ⭐ 239 | 🐛 25 | 🌐 Kotlin | 📅 2026-10-10 - backup and sync files with WebDAV share. `MIT`
 * [ndl/wedaban](https://github.com/ndl/wedaban) ⭐ 2 | 🐛 0 | 🌐 Kotlin | 📅 2020-09-28 - an implementation of Android Backup API for backups to WebDAV servers. `WIP`
@@ -246,7 +246,7 @@ See an example [WebDAV with CORS using Lighttpd](https://gist.github.com/stokito
 
 #### Players
 
-* [NOVA](https://github.com/nova-video-player/aos-AVP) ⭐ 4,852 | 🐛 996 | 🌐 HTML | 📅 2026-11-29 - an open source video player with AndroidTV support. `Apache-2.0`
+* [NOVA](https://github.com/nova-video-player/aos-AVP) ⭐ 4,856 | 🐛 999 | 🌐 HTML | 📅 2026-11-30 - an open source video player with AndroidTV support. `Apache-2.0`
 * [danfr/webdav-player](https://github.com/danfr/webdav-player) ⚠️ Archived - access to remote WebDAV repository and play media files using VLC. `WIP`
 * [CloudBeats](https://www.cloudbeatsapp.com/) - A music player. `Proprietary`
 * [Capriccio ](https://play.google.com/store/apps/details?id=me.ideariboso.capriccio) - a music player. `Proprietary`
@@ -261,12 +261,12 @@ See an example [WebDAV with CORS using Lighttpd](https://gist.github.com/stokito
 
 *Apps that support WebDAV in some form, e.g. for backup and sync*
 
-* [Keepass2Android](https://play.google.com/store/apps/details?id=keepass2android.keepass2android) - KeePass-based password manager that supports WebDAV sync. [Sources](https://github.com/PhilippC/keepass2android) ⭐ 6,439 | 🐛 1,045 | 🌐 C# | 📅 2026-11-30. `GPL3`
-* [BeeCount](https://github.com/TNT-Likely/BeeCount) ⭐ 2,931 | 🐛 156 | 🌐 Dart | 📅 2026-11-28 – Privacy-first expense tracker with multi-backend cloud sync including WebDAV. `Source-Available` `Dart`
-* [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,727 | 🐛 96 | 🌐 Dart | 📅 2026-11-28 – Micro habits tracking app with [sync via WebDAV](https://github.com/FriesI23/mhabit/wiki/Feature%EA%9E%89-WebDAV-Sync) ⭐ 1,727 | 🐛 96 | 🌐 Dart | 📅 2026-11-28. `AL2` `Dart`  `Apache-2.0`
+* [Keepass2Android](https://play.google.com/store/apps/details?id=keepass2android.keepass2android) - KeePass-based password manager that supports WebDAV sync. [Sources](https://github.com/PhilippC/keepass2android) ⭐ 6,441 | 🐛 1,045 | 🌐 C# | 📅 2026-12-01. `GPL3`
+* [BeeCount](https://github.com/TNT-Likely/BeeCount) ⭐ 2,942 | 🐛 158 | 🌐 Dart | 📅 2026-12-01 – Privacy-first expense tracker with multi-backend cloud sync including WebDAV. `Source-Available` `Dart`
+* [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,732 | 🐛 97 | 🌐 Dart | 📅 2026-12-01 – Micro habits tracking app with [sync via WebDAV](https://github.com/FriesI23/mhabit/wiki/Feature%EA%9E%89-WebDAV-Sync) ⭐ 1,732 | 🐛 97 | 🌐 Dart | 📅 2026-12-01. `AL2` `Dart`  `Apache-2.0`
 * [SimpleTask](https://github.com/mpcjanssen/simpletask-android) ⚠️ Archived - a simple task manager. `GPL3` `Kotlin`
-* [ntodotxt](https://github.com/tmaegel/ntodotxt) ⭐ 227 | 🐛 37 | 🌐 Dart | 📅 2026-11-06 - TODO App with sync via WebDAV. `MIT`
-* [Easemic](https://github.com/dirtyfancy/easemic) ⭐ 19 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-17 - Native Android comic and manga reader supporting encrypted cloud streaming and library backup over WebDAV. `Apache-2.0` `Kotlin`
+* [ntodotxt](https://github.com/tmaegel/ntodotxt) ⭐ 228 | 🐛 39 | 🌐 Dart | 📅 2026-11-06 - TODO App with sync via WebDAV. `MIT`
+* [Easemic](https://github.com/dirtyfancy/easemic) ⭐ 20 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-17 - Native Android comic and manga reader supporting encrypted cloud streaming and library backup over WebDAV. `Apache-2.0` `Kotlin`
 * [pokatomnik/Davno](https://github.com/pokatomnik/Davno) ⭐ 2 | 🐛 1 | 🌐 Kotlin | 📅 2023-03-30 - Web**DAV NO**tes, Android app, unfinished. `WIP`, `Kotlin`
 * [Joplin](https://play.google.com/store/apps/details?id=net.cozic.joplin) - Note taking and to-do application that supports WebDAV sync.
 * [Moon+ Reader](https://www.moondownload.com) - Reading app that supports syncing books, reading position, notes, & highlights via WebDAV. `Proprietary`
@@ -293,8 +293,8 @@ See an example [WebDAV with CORS using Lighttpd](https://gist.github.com/stokito
 
 *Apps that support WebDAV in some form, e.g. for backup and sync*
 
-* [BeeCount](https://apps.apple.com/app/id6754611670) – Privacy-first expense tracker with multi-backend cloud sync including WebDAV. [Source](https://github.com/TNT-Likely/BeeCount) ⭐ 2,931 | 🐛 156 | 🌐 Dart | 📅 2026-11-28. `Source-Available` `Dart`
-* [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,727 | 🐛 96 | 🌐 Dart | 📅 2026-11-28 – Micro habits tracking app with [sync via WebDAV](https://github.com/FriesI23/mhabit/wiki/Feature%EA%9E%89-WebDAV-Sync) ⭐ 1,727 | 🐛 96 | 🌐 Dart | 📅 2026-11-28. `AL2` `Dart`  `Apache-2.0`
+* [BeeCount](https://apps.apple.com/app/id6754611670) – Privacy-first expense tracker with multi-backend cloud sync including WebDAV. [Source](https://github.com/TNT-Likely/BeeCount) ⭐ 2,942 | 🐛 158 | 🌐 Dart | 📅 2026-12-01. `Source-Available` `Dart`
+* [Table Habit](https://github.com/FriesI23/mhabit) ⭐ 1,732 | 🐛 97 | 🌐 Dart | 📅 2026-12-01 – Micro habits tracking app with [sync via WebDAV](https://github.com/FriesI23/mhabit/wiki/Feature%EA%9E%89-WebDAV-Sync) ⭐ 1,732 | 🐛 97 | 🌐 Dart | 📅 2026-12-01. `AL2` `Dart`  `Apache-2.0`
 * [1Writer](https://apps.apple.com/app/1writer-markdown-text-editor/id680469088) - Markdown text editor that supports importing from WebDAV.
 * [beorg](https://apps.apple.com/app/beorg-to-do-list-agenda/id1238649962) - TO-DO list and agenda app with WebDAV sync support.
 * [GoodReader](https://apps.apple.com/app/goodreader-pdf-editor-viewer/id777310222) - PDF viewer and editor that supports WebDAV sync.
@@ -326,7 +326,7 @@ See an example [WebDAV with CORS using Lighttpd](https://gist.github.com/stokito
 
 ### Go
 
-* [go-webdav](https://github.com/emersion/go-webdav) ⭐ 504 | 🐛 57 | 🌐 Go | 📅 2026-11-25 - Client library for WebDAV, CalDAV and CardDAV.
+* [go-webdav](https://github.com/emersion/go-webdav) ⭐ 504 | 🐛 56 | 🌐 Go | 📅 2026-12-01 - Client library for WebDAV, CalDAV and CardDAV.
 * [gowebdav](https://github.com/studio-b12/gowebdav) ⭐ 375 | 🐛 11 | 🌐 Go | 📅 2026-07-09 - WebDAV client library and command line tool.
 * [golang.org/x/net/webdav](https://godoc.org/golang.org/x/net/webdav) - WebDAV server implementation as part of the standard library.
 
@@ -401,4 +401,4 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
